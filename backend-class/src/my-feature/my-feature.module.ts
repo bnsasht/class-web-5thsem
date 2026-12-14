@@ -1,9 +1,10 @@
 import { Module } from "@nestjs/common";
 import { MyFeatureController } from "./my-feature.controller.js";
+import { MyFeatureService } from "./my-feature.service.js";
 
 @Module(
     {
         controllers: [MyFeatureController],
-        providers: []
+        providers: [MyFeatureService]
     }
 )export class MyFeatureModule {}
